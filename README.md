@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./assets/img/image.gif" alt="Icreatechs Logo">
-  <h3>Icreatechs IT Curriculum and Training Guide</h3>
+  <h3>Icreatechs IT Curriculum and Training Guide — 2027 Edition</h3>
   <div align="center">
 
 [![GitHub Stars](https://img.shields.io/github/stars/carlcastanas/IT-curriculum-guide)](https://github.com/carlcastanas/IT-curriculum-guide/stargazers)
@@ -20,6 +20,8 @@ Starting a career in Information Technology (IT) may be both thrilling and intim
 
 - [Summary](#summary)
   - [Overview](#overview)
+  - [What's New in 2027](#whats-new-in-2027)
+  - [Learning and Working with AI in 2027](#learning-and-working-with-ai-in-2027)
   - [Programming Fundamentals](#programming-fundamentals)
   - [Web Development](#web-development)
   - [Mobile Development](#mobile-development)
@@ -27,6 +29,9 @@ Starting a career in Information Technology (IT) may be both thrilling and intim
   - [Networking Basics](#networking-basics)
   - [Cybersecurity](#cybersecurity)
   - [Cloud Computing](#cloud-computing)
+  - [DevOps and Automation](#devops-and-automation)
+  - [Data and AI](#data-and-ai)
+  - [Certifications by Path](#certifications-by-path)
   - [General Programming Languages](#general-programming-languages)
   - [Free Courses You Need To Try](#free-courses-you-need-to-try)
   - [Frontend Mini Guide](#frontend-mini-guide)
@@ -41,24 +46,47 @@ Starting a career in Information Technology (IT) may be both thrilling and intim
     - [Coding Practice and Challenges](#coding-practice-and-challenges)
     - [Documentation and Tutorials](#documentation-and-tutorials)
   - [2-Year Time Frame Roadmap](#2-year-time-frame-roadmap)
-  - [Tips for building a resume](#Resume-Writing-Guide)
+  - [Tips for building a resume](#resume-writing-guide)
   - [Tips for Improving IT Skills](#tips-for-improving-it-skills)
   - [How to Contribute](#how-to-contribute)
+  - [Follow for Updates](#follow-for-updates)
+
+## What's New in 2027
+
+- **AI everywhere:** a new section on using AI without skipping the fundamentals.
+- **New sections:** DevOps, data and AI, and certifications by path.
+- **Current tools:** retired technology such as Xamarin, Recoil, and CCENT was replaced.
+- **Certification changes:** CompTIA **Security+ SY0-801** is current, and SY0-701 (English) retires on June 11, 2027.
+- **Fixed links:** dead links were replaced with working ones.
+
+## Learning and Working with AI in 2027
+
+AI is now part of everyday development. In the [2026 Stack Overflow Developer Survey](https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/), 66% of respondents used coding assistants or coding agents. Employers still need people who understand the code.
+
+| Do | Avoid |
+| --- | --- |
+| Try the problem yourself first, then ask for hints | Pasting an answer you cannot explain |
+| Ask AI to explain errors, quiz you, and review your code | Trusting output without running and testing it |
+| Read every change an agent makes before you commit it | Giving an agent production access or real credentials |
+| Check that a suggested package exists and is maintained | Pasting passwords, API keys, or client data into a chat |
+
+**Skills worth learning:** writing clear specifications, reviewing code, writing tests, calling an LLM API, retrieval-augmented generation (RAG), the [Model Context Protocol](https://modelcontextprotocol.io/), and defending against [prompt injection](https://portswigger.net/web-security/llm-attacks).
 
 ## Programming Fundamentals
 
-- Languages: [Python](https://www.python.org/), [Java](https://www.java.com/), [C++](http://www.cplusplus.com/), [Rust](https://www.rust-lang.org/)
+- Languages: [Python](https://www.python.org/), [TypeScript](https://www.typescriptlang.org/), [Go](https://go.dev/), [Java](https://www.java.com/), [C++](http://www.cplusplus.com/), [Rust](https://www.rust-lang.org/)
 - [Codecademy Python Course](https://www.codecademy.com/learn/learn-python-3)
 - [Coursera - Programming for Everybody (Python)](https://www.coursera.org/specializations/python)
-- [edX - Introduction to Java Programming](https://www.edx.org/course/introduction-to-java-programming)
+- [University of Helsinki - Java Programming (free)](https://java-programming.mooc.fi/)
 - [The Rust Programming Language](https://doc.rust-lang.org/stable/book/)
 
 ## Web Development
 
+- [MDN Learn Web Development](https://developer.mozilla.org/en-US/docs/Learn_web_development): the best free starting point
 - [HTML and CSS fundamentals](https://www.w3schools.com/html/), [CSS-Tricks](https://css-tricks.com/)
 - [JavaScript MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-- Frontend frameworks: [React](https://reactjs.org/), [Angular](https://angular.io/), [Vue.js](https://vuejs.org/)
-- State Management: React([Redux](https://redux.js.org/), [Zustand](https://github.com/pmndrs/zustand), [Redux Toolkit](https://redux-toolkit.js.org/), [Recoil](https://recoiljs.org/)), Vue([Pinia](https://pinia.vuejs.org/))
+- Frontend frameworks: [React](https://react.dev/), [Angular](https://angular.dev/), [Vue.js](https://vuejs.org/)
+- State Management: React([Redux](https://redux.js.org/), [Zustand](https://github.com/pmndrs/zustand), [Redux Toolkit](https://redux-toolkit.js.org/), [TanStack Query](https://tanstack.com/query/latest) for server data), Vue([Pinia](https://pinia.vuejs.org/))
 - Backend technologies: [Node.js](https://nodejs.org/), [Django](https://www.djangoproject.com/), [Ruby on Rails](https://rubyonrails.org/)
 - [FreeCodeCamp](https://www.freecodecamp.org/): Hands-on web development projects
 
@@ -73,32 +101,61 @@ Starting a career in Information Technology (IT) may be both thrilling and intim
 - Relational databases: [MySQL](https://www.mysql.com/), [PostgreSQL](https://www.postgresql.org/)
 - Database design: [Database Design - Stanford University](https://web.stanford.edu/class/cs145/)
 - SQL querying and optimization: [SQLZoo](https://sqlzoo.net/), [LeetCode Database Problems](https://leetcode.com/problemset/database/)
-- Introduction to NoSQL databases: [MongoDB University](https://university.mongodb.com/), [Firebase](https://firebase.google.com/docs/database)
-- CS50's Introduction to Databases with SQL: [Harvard Univeristy](https://cs50.harvard.edu/x/2023/zoom/#sql), [Edx (Starts on October 1, 2023)](https://cs50.edx.org/sql)
+- Introduction to NoSQL databases: [MongoDB University](https://learn.mongodb.com/), [Firebase](https://firebase.google.com/docs/database)
+- CS50's Introduction to Databases with SQL: [Harvard University (free)](https://cs50.harvard.edu/sql/)
+- Vector search for AI apps: [pgvector for PostgreSQL](https://github.com/pgvector/pgvector)
 
 ## Networking Basics
 
 - [TCP/IP Illustrated](https://www.amazon.com/TCP-Illustrated-Vol-Addison-Wesley-Professional/dp/0321336313)
-- [Networking Basics - Cisco](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/entry/ccent.html)
-- [SubnettingPractice](http://www.subnettingpractice.com/)
+- [Networking Basics - Cisco Networking Academy](https://www.netacad.com/courses/networking-basics)
+- [Subnetting practice - subnetipv4.com](https://subnetipv4.com/)
 - [Wireshark](https://www.wireshark.org/) for network analysis
-- [Cybrary - Networking](https://www.cybrary.it/catalog/cybrary/courses/networking-fundamentals/)
+- [Professor Messer's free Network+ course](https://www.professormesser.com/network-plus/n10-009/n10-009-video/n10-009-training-course/)
 
 ## Cybersecurity
 
-- Types of cyber threats: [OWASP Top Ten](https://owasp.org/www-project-top-ten/)
+- Types of cyber threats: [OWASP Top Ten](https://top10.owasp.org/2025/)
 - [Cryptography and Network Security](https://www.amazon.com/Cryptography-Network-Security-Principles-Practice/dp/0134444280)
-- [Metasploit Unleashed](https://www.metasploitunleashed.com/)
-- [HackerRank - Cybersecurity Challenges](https://www.hackerrank.com/domains/tutorials/10-days-of-cybersecurity)
-- [Cyber Security Courses on Coursera](https://www.coursera.org/browse/information-technology/cyber-security)
+- [Metasploit Unleashed](https://www.offsec.com/metasploit-unleashed/)
+- [TryHackMe](https://tryhackme.com/) and [picoCTF](https://picoctf.org/): beginner-friendly practice
+- [Google Cybersecurity Certificate](https://www.coursera.org/professional-certificates/google-cybersecurity)
+- Full path: my [Cybersecurity Roadmap 2027](https://github.com/carlcastanas/Cybersecurity-Roadmap)
 
 ## Cloud Computing
 
 - Introduction to cloud services: [AWS](https://aws.amazon.com/), [Azure](https://azure.microsoft.com/), [GCP](https://cloud.google.com/)
-- Cloud deployment models: [IaaS, PaaS, SaaS](https://www.redhat.com/en/topics/cloud-computing/cloud-service-models)
+- Cloud deployment models: [IaaS, PaaS, SaaS](https://aws.amazon.com/types-of-cloud-computing/)
 - Virtualization and containerization: [Docker](https://www.docker.com/), [Kubernetes](https://kubernetes.io/)
 - [AWS Training and Certification](https://aws.amazon.com/training/)
-- [Azure Learn](https://docs.microsoft.com/en-us/learn/azure/)
+- [Azure Learn](https://learn.microsoft.com/en-us/training/azure/)
+
+## DevOps and Automation
+
+- Version control: [Git](https://git-scm.com/doc) and [GitHub Skills](https://skills.github.com/)
+- CI/CD: [GitHub Actions](https://docs.github.com/en/actions)
+- Infrastructure as code: [Terraform](https://developer.hashicorp.com/terraform/tutorials) or [OpenTofu](https://opentofu.org/)
+- Configuration: [Ansible](https://docs.ansible.com/)
+- Monitoring: [Prometheus](https://prometheus.io/), [Grafana](https://grafana.com/), and [OpenTelemetry](https://opentelemetry.io/)
+
+## Data and AI
+
+- Data analysis: [Kaggle Learn](https://www.kaggle.com/learn) (free short courses)
+- Machine learning: [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) and [fast.ai](https://www.fast.ai/)
+- LLMs and agents: [Hugging Face Learn](https://huggingface.co/learn) (free)
+- Run models locally: [Ollama](https://ollama.com/)
+- Responsible AI: [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+
+## Certifications by Path
+
+| Path | Start with | Then |
+| --- | --- | --- |
+| IT support | [CompTIA A+](https://www.comptia.org/en-us/certifications/a/) | [Network+](https://www.comptia.org/en-us/certifications/network/) |
+| Networking | [Network+](https://www.comptia.org/en-us/certifications/network/) | [Cisco CCNA](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html) |
+| Cybersecurity | [Security+ SY0-801](https://www.comptia.org/en-us/certifications/security/) | [CySA+](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/) |
+| Cloud | [AWS Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) | [AWS Solutions Architect Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/) |
+
+Projects matter as much as certificates. Choose one path and build something for it.
 
 ---
 
@@ -107,6 +164,10 @@ Starting a career in Information Technology (IT) may be both thrilling and intim
 Programming languages are the heart of software development. Each language has its strengths and applications. Here's a quick overview:
 
 - **Python**: A versatile language known for its readability and simplicity. It's great for beginners and has a wide range of applications, from web development to data science. [Learn more](https://python.org)
+
+- **TypeScript**: JavaScript with types, and a common default for new web projects. [Learn more](https://www.typescriptlang.org/)
+
+- **Go**: A simple, fast language used for cloud tools and backend services. [Learn more](https://go.dev)
 
 - **JavaScript**: The language of the web, used for building interactive websites and web applications. It's also used for server-side development with Node.js. [Learn more](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
@@ -128,7 +189,7 @@ Programming languages are the heart of software development. Each language has i
 
 - [Codecademy Python Course](https://www.codecademy.com/learn/learn-python-3)
 - [Coursera - Programming for Everybody (Python)](https://www.coursera.org/specializations/python)
-- [edX - Introduction to Java Programming](https://www.edx.org/course/introduction-to-java-programming)
+- [University of Helsinki - Java Programming (free)](https://java-programming.mooc.fi/)
 - [Introduction to Computer Science](https://pll.harvard.edu/course/cs50-introduction-computer-science?delta=0)
 - [Web Programming with Python and JavaScript](https://pll.harvard.edu/course/cs50s-web-programming-python-and-javascript?delta=0)
 - [Introduction to Programming with Scratch](https://pll.harvard.edu/course/cs50s-introduction-programming-scratch?delta=0)
@@ -160,9 +221,9 @@ Programming languages are the heart of software development. Each language has i
 - **Intermediate**
 
   - **JS Frameworks**
-    - [React](https://reactjs.org/)
+    - [React](https://react.dev/)
     - [Vue](https://vuejs.org/)
-    - [Angular](https://angular.io/)
+    - [Angular](https://angular.dev/)
     - [Svelte](https://svelte.dev/)
     - [Astro](https://astro.build/)
   - **CSS Frameworks**
@@ -179,14 +240,14 @@ Programming languages are the heart of software development. Each language has i
     - Android, iOS
       - [React Native](https://reactnative.dev/)
       - [Flutter](https://flutter.dev/)
-      - [Xamarin](https://dotnet.microsoft.com/apps/xamarin)
+      - [.NET MAUI](https://dotnet.microsoft.com/en-us/apps/maui)
     - Windows, macOS, Linux
+      - [Tauri](https://tauri.app/)
       - [Electron](https://www.electronjs.org/)
       - [Qt](https://www.qt.io/)
       - [Avalonia](https://avaloniaui.net/)
       - [JavaFX](https://openjfx.io/)
       - [NW.js](https://nwjs.io/)
-      - [Proton Native](https://proton-native.js.org/)
       - [Sciter](https://sciter.com/)
 
 - **Advanced**
@@ -229,6 +290,8 @@ Programming languages are the heart of software development. Each language has i
 
 - **Backend Frameworks**
 
+  - [FastAPI (Python)](https://fastapi.tiangolo.com/)
+  - [NestJS (Node.js)](https://nestjs.com/)
   - [Express.js (Node.js)](https://expressjs.com/)
   - [Ruby on Rails](https://rubyonrails.org/)
   - [Django (Python)](https://www.djangoproject.com/)
@@ -242,7 +305,7 @@ Programming languages are the heart of software development. Each language has i
 
 - **Advanced**
   - **Backend Cloud Services**
-    - [Supabase](https://supabase.io/)
+    - [Supabase](https://supabase.com/)
     - [Firebase](https://firebase.google.com/)
     - [Pocketbase](https://www.pocketbase.io/)
   - **Server Deployment**
@@ -269,6 +332,8 @@ PBL is a dynamic approach to mastering new skills. Instead of just reading about
 - **E-commerce Platform**: Build a virtual shop with product listings, shopping cart, and secure checkout.
 - **Social Media App**: Create a platform for users to connect, share posts, and engage.
 - **Task Management Tool**: Craft a robust app to organize tasks, deadlines, and priorities.
+- **AI Study Assistant**: Answer questions from your own notes using retrieval, and show the source of each answer.
+- **Home Lab Dashboard**: Monitor your own servers or containers and send alerts.
 - **Real-time Chat Application**: Develop a chat app where users can exchange messages instantly.
 - **Portfolio Website**: Showcase your skills with an impressive portfolio site.
 
@@ -283,7 +348,7 @@ PBL is a dynamic approach to mastering new skills. Instead of just reading about
 
 ## Possible Job Roles
 
-| Job Role                     | Average Salary (PHP) | US Average (PHP) | AUS Average (PHP) | PH Average (PHP) |
+| Job Role                     | Overall Average (PHP) | US Average (in PHP) | AUS Average (in PHP) | PH Average (PHP) |
 | ---------------------------- | -------------------- | ---------------- | ----------------- | ---------------- |
 | Software Developer           | ₱1,200,000           | ₱5,720,000       | ₱4,110,000        | ₱500,000         |
 | Web Developer                | ₱900,000             | ₱4,285,000       | ₱2,860,000        | ₱400,000         |
@@ -300,7 +365,9 @@ PBL is a dynamic approach to mastering new skills. Instead of just reading about
 | Software Tester              | ₱800,000             | ₱3,800,000       | ₱3,080,000        | ₱450,000         |
 | Technical Support Engineer   | ₱700,000             | ₱3,325,000       | ₱2,750,000        | ₱400,000         |
 
-**Note:** Salaries are approximate averages and can vary based on experience, location, and other factors.
+**Note:** These are rough estimates from the 2023 edition, all shown in Philippine pesos. Check current job posts before making decisions.
+
+**Latest official US medians (BLS, May 2025):** [software developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) $135,980, [information security analysts](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm) $129,180, [web developers](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) $92,650, and [computer support specialists](https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm) $62,890. Support jobs are projected to decline 3% from 2025 to 2035, so use support as a stepping stone to networking, cloud, or security.
 
 ## Training Resources
 
@@ -332,73 +399,62 @@ PBL is a dynamic approach to mastering new skills. Instead of just reading about
 
 | Year | Quarter | Subjects to Cover                                                                                                           | Resources                                                                                                                                                                                                                                                                              |
 | ---- | ------- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1    | Q1      | Programming Fundamentals<br>Web Development (HTML, CSS, JavaScript)                                                         | [Codecademy](https://www.codecademy.com/learn/introduction-to-programming), [MDN](https://developer.mozilla.org/en-US/docs/Learn), [freeCodeCamp](https://www.freecodecamp.org/)                                                                                                       |
-|      | Q2      | Web Development (Frontend frameworks)<br>Databases (Relational databases and SQL)                                           | [React](https://reactjs.org/docs/getting-started.html), [Angular](https://angular.io/docs), [Vue.js](https://vuejs.org/v2/guide/), [SQLZoo](https://sqlzoo.net/), [W3Schools](https://www.w3schools.com/sql/)                                                                          |
-|      | Q3      | Networking Basics<br>Databases (Database design and normalization)                                                          | [Cisco Networking Basics](https://www.netacad.com/courses/networking/networking-basics), [Database Design Tutorial](https://www.guru99.com/database-normalization.html), [Advanced SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql?view=sql-server-ver15) |
-|      | Q4      | Cybersecurity (Introduction)<br>Cloud Computing (Introduction)                                                              | [Cybrary](https://www.cybrary.it/course/introduction-cyber-security/), [Cloud Computing Fundamentals](https://aws.amazon.com/getting-started/fundamentals-overview/)                                                                                                                   |
-| 2    | Q1      | Web Development (Backend technologies)<br>Cybersecurity (Cryptography and Network Security)                                 | [Node.js](https://nodejs.org/en/docs/), [Django](https://docs.djangoproject.com/en/3.2/), [Flask](https://flask.palletsprojects.com/en/2.0.x/), [Khan Academy Cryptography](https://www.khanacademy.org/computing/computer-science/cryptography)                                       |
-|      | Q2      | Networking Basics (IP addressing, subnetting)<br>Cloud Computing (Virtualization and containerization)                      | [SubnettingPractice](https://www.subnettingpractice.com/), [IPv6 Essentials](http://ipv6-essentials.com/), [Docker Documentation](https://docs.docker.com/), [Kubernetes Documentation](https://kubernetes.io/docs/home/)                                                              |
-|      | Q3      | Cybersecurity (Ethical hacking, penetration testing)<br>Cloud Computing (Cloud services and deployment models)              | [Metasploit Unleashed](https://www.metasploitunleashed.com/), [Amazon Web Services](https://aws.amazon.com/getting-started/), [Microsoft Azure](https://learn.microsoft.com/en-us/azure/), [Google Cloud Platform](https://cloud.google.com/)                                          |
-|      | Q4      | Finalize any remaining subjects<br>Enhance skills in specific areas of interest<br>Continuous learning and project building | -                                                                                                                                                                                                                                                                                      |
+| 1    | Q1      | Programming Fundamentals<br>Web Development (HTML, CSS, JavaScript)                                                         | [Codecademy](https://www.codecademy.com/learn/learn-how-to-code), [MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development), [freeCodeCamp](https://www.freecodecamp.org/)                                                                                                       |
+|      | Q2      | Web Development (Frontend frameworks)<br>Databases (Relational databases and SQL)                                           | [React](https://react.dev/learn), [Angular](https://angular.dev/overview), [Vue.js](https://vuejs.org/guide/introduction.html), [SQLZoo](https://sqlzoo.net/), [W3Schools](https://www.w3schools.com/sql/)                                                                          |
+|      | Q3      | Networking Basics<br>Databases (Database design and normalization)                                                          | [Cisco Networking Basics](https://www.netacad.com/courses/networking-basics), [Database Design Tutorial](https://www.guru99.com/database-normalization.html), [Advanced SQL](https://learn.microsoft.com/en-us/sql/t-sql/queries/select-transact-sql?view=sql-server-ver15) |
+|      | Q4      | Cybersecurity (Introduction)<br>Cloud Computing (Introduction)                                                              | [Cisco Introduction to Cybersecurity](https://www.netacad.com/courses/introduction-to-cybersecurity), [Cloud Computing Fundamentals](https://aws.amazon.com/getting-started/fundamentals-overview/)                                                                                                                   |
+| 2    | Q1      | Web Development (Backend technologies)<br>Cybersecurity (Cryptography and Network Security)                                 | [Node.js](https://nodejs.org/en/docs/), [Django](https://docs.djangoproject.com/en/stable/), [Flask](https://flask.palletsprojects.com/en/stable/), [Khan Academy Cryptography](https://www.khanacademy.org/computing/computer-science/cryptography)                                       |
+|      | Q2      | Networking Basics (IP addressing, subnetting)<br>Cloud Computing (Virtualization and containerization)                      | [subnetipv4.com](https://subnetipv4.com/), [Docker Documentation](https://docs.docker.com/), [Kubernetes Documentation](https://kubernetes.io/docs/home/)                                                              |
+|      | Q3      | Cybersecurity (Ethical hacking, penetration testing)<br>Cloud Computing (Cloud services and deployment models)              | [Metasploit Unleashed](https://www.offsec.com/metasploit-unleashed/), [Amazon Web Services](https://aws.amazon.com/getting-started/), [Microsoft Azure](https://learn.microsoft.com/en-us/azure/), [Google Cloud Platform](https://cloud.google.com/)                                          |
+|      | Q4      | Finalize any remaining subjects<br>Build one AI-assisted project and review its security<br>Enhance skills in specific areas of interest<br>Continuous learning and project building | -                                                                                                                                                                                                                                                                                      |
 
 **Note:** The provided resources are just starting points. Feel free to explore additional online courses, tutorials, and documentation.
 
 ## Resume Writing Guide
 
-## Introduction
+Creating a professional and effective resume is crucial when applying for tech-related jobs. Your resume is often the first impression you make on potential employers, so it's essential to present your skills, experience, and qualifications in a clear and compelling way. This section gives you guidelines, tips, and a sample resume tailored for the tech industry.
 
-Creating a professional and effective resume is crucial when applying for tech-related jobs. Your resume is often the first impression you make on potential employers, so it's essential to present your skills, experience, and qualifications in a clear and compelling way. This README file provides you with guidelines, tips, and a sample resume tailored for the tech industry.
-
-## Table of Contents
-
-1. [Getting Started](#getting-started)
-2. [Resume Sections](#resume-sections)
-3. [Formatting Tips](#formatting-tips)
-4. [Content Tips](#content-tips)
-5. [Sample Tech Resume](#sample-tech-resume)
-6. [Additional Resources](#additional-resources)
-
-## Getting Started
+### Getting Started
 
 Before you begin, gather all the necessary information about your education, work experience, tech skills, and achievements. Having this information on hand will make the resume writing process smoother.
 
-## Resume Sections
+### Resume Sections
 
 A well-structured tech resume typically includes the following sections:
 
-### 1. Contact Information
+#### 1. Contact Information
 
 Include your full name, phone number, email address, and optionally your LinkedIn profile.
 
-### 2. Summary or Objective
+#### 2. Summary or Objective
 
 Write a concise statement that highlights your expertise, tech skills, and what you can bring to the tech industry.
 
-### 3. Education
+#### 3. Education
 
 List your educational background, including tech-related degrees earned, institutions attended, graduation dates, and relevant honors.
 
-### 4. Work Experience
+#### 4. Work Experience
 
 Detail your relevant tech work history in reverse chronological order. Include your job title, company name, employment dates, and a bullet-point list of your tech responsibilities and accomplishments.
 
-### 5. Tech Skills
+#### 5. Tech Skills
 
 Showcase your technical skills that are relevant to the tech job you're applying for. This can include programming languages, software, frameworks, and tools.
 
-### 6. Projects
+#### 6. Projects
 
 Highlight tech projects you've worked on, including personal projects, open-source contributions, and relevant team projects.
 
-### 7. Certifications
+#### 7. Certifications
 
 List any tech certifications or training you've completed, such as programming certifications or cloud computing certifications.
 
-### 8. Activities and Interests
+#### 8. Activities and Interests
 
 Include tech-related hobbies or activities that demonstrate your passion for technology and innovation.
 
-## Formatting Tips
+### Formatting Tips
 
 - **Consistency**: Maintain a consistent format for headings, bullet points, fonts, and spacing throughout your tech resume.
 
@@ -408,9 +464,11 @@ Include tech-related hobbies or activities that demonstrate your passion for tec
 
 - **Length**: Aim for a one-page tech resume for less experienced candidates and a maximum of two pages for more experienced tech professionals.
 
+- **ATS-Friendly**: Many employers screen resumes with software. Use standard headings, plain layouts, and relevant keywords from the job post.
+
 - **File Format**: Save your tech resume as a PDF to ensure it retains its formatting across different devices.
 
-## Content Tips
+### Content Tips
 
 - **Tailor for the Tech Job**: Customize your tech resume for each job application by emphasizing the tech skills and experiences most relevant to the specific tech role.
 
@@ -420,20 +478,20 @@ Include tech-related hobbies or activities that demonstrate your passion for tec
 
 - **Be Honest**: Be truthful in your tech resume. Any false tech information can have serious consequences.
 
-## Sample Tech Resume
+### Sample Tech Resume
 
 Here's a sample tech resume that you can use as a reference:
-[Sample Tech Resume](https://cdn-careerservices.fas.harvard.edu/wp-content/uploads/sites/161/2023/08/College-CS-Resume-Example.pdf)
+[Harvard resume guide and samples](https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/)
 
-## Additional Resources
+### Additional Resources
 
 - [Tech Resume Writing Tips by Dice](https://www.dice.com/tech-candidate/how-to-write-a-resume)
-- [GitHub's Guide to an Awesome GitHub Profile](https://github.com/features/actions)
+- [GitHub's Guide to Your Profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/about-your-profile)
 - [Coursera's Computer Science Courses](https://www.coursera.org/browse/computer-science)
 
 Remember, your tech resume should showcase your technical prowess and enthusiasm for the field. Regularly update it to reflect your latest projects and tech skills. Good luck with your tech job search!
 
-## Tips for Enhancing IT Skills
+## Tips for Improving IT Skills
 
 - **Consistent Practice:** Regularly practice coding, problem-solving, and hands-on projects to reinforce your skills.
 - **Project Development:** Create personal projects to apply your newfound knowledge in practical scenarios.
@@ -462,7 +520,7 @@ We welcome contributions to improve and expand this IT Curriculum and Training G
    - Clone your forked repository by running the following command:
 
      ```shell
-     git clone https://github.com/carlcastanas/it-curriculum-guide.git
+     git clone https://github.com/YOUR-USERNAME/IT-curriculum-guide.git
      ```
 
 3. **Create a New Branch:**
@@ -470,7 +528,7 @@ We welcome contributions to improve and expand this IT Curriculum and Training G
    - Move into the cloned repository's directory:
 
      ```shell
-     cd it-curriculum-guide
+     cd IT-curriculum-guide
      ```
 
    - Create a new branch for your contributions. Choose a descriptive branch name that reflects the changes you'll make:
@@ -521,4 +579,20 @@ We welcome contributions to improve and expand this IT Curriculum and Training G
 8. **Your Contribution Is Merged:**
    - Once your pull request is approved and any necessary changes are made, it will be merged into the main repository.
    - Congratulations! You've successfully contributed to the IT Curriculum and Training Guide.
-     ](.)
+
+## Follow for Updates
+
+**Follow me on GitHub to get the latest updates to this guide and new roadmaps:**
+
+[![Follow @carlcastanas on GitHub](https://img.shields.io/badge/Follow-%40carlcastanas-181717?style=for-the-badge&logo=github)](https://github.com/carlcastanas)
+[![Star this repo](https://img.shields.io/badge/Star-this%20repo-FFD700?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlcastanas/IT-curriculum-guide)
+
+### More Roadmaps
+
+- [Cybersecurity Roadmap 2027](https://github.com/carlcastanas/Cybersecurity-Roadmap) — agentic hacking, defense, labs, and certifications
+- [Web Development Roadmap](https://github.com/carlcastanas/Web-Development-Roadmap) — frontend to full stack in 6 months
+- [Computer Science Roadmap](https://github.com/carlcastanas/Computer-Science-Roadmap) — a 4-year computer science path
+- [Software Engineer Roadmap](https://github.com/carlcastanas/Software-Engineer-Roadmap-2) — skills, portfolio, and career growth
+- [IT Beginners Guide](https://github.com/carlcastanas/IT-GUIDE) — BSIT subjects with matching resources
+
+**Last updated:** December 28, 2026 (2027 Edition)
