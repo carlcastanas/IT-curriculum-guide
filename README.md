@@ -119,6 +119,7 @@ AI is now part of everyday development. In the [2026 Stack Overflow Developer Su
 - [Cryptography and Network Security](https://www.amazon.com/Cryptography-Network-Security-Principles-Practice/dp/0134444280)
 - [Metasploit Unleashed](https://www.offsec.com/metasploit-unleashed/)
 - [TryHackMe](https://tryhackme.com/) and [picoCTF](https://picoctf.org/): beginner-friendly practice
+- [MockExamKit Security+ PBQ Labs](https://mockexamkit.com/security-plus-pbq-practice): free, zero-login CompTIA Security+ (SY0-801) practice questions, 5 interactive PBQ labs, and port/acronym drills
 - [Google Cybersecurity Certificate](https://www.coursera.org/professional-certificates/google-cybersecurity)
 - Full path: my [Cybersecurity Roadmap 2027](https://github.com/carlcastanas/Cybersecurity-Roadmap)
 
