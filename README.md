@@ -110,6 +110,7 @@ AI is now part of everyday development. In the [2026 Stack Overflow Developer Su
 - [TCP/IP Illustrated](https://www.amazon.com/TCP-Illustrated-Vol-Addison-Wesley-Professional/dp/0321336313)
 - [Networking Basics - Cisco Networking Academy](https://www.netacad.com/courses/networking-basics)
 - [Subnetting practice - subnetipv4.com](https://subnetipv4.com/)
+- [Worked VLSM example - BenchCert](https://benchcert.app/guides/vlsm)
 - [Wireshark](https://www.wireshark.org/) for network analysis
 - [Professor Messer's free Network+ course](https://www.professormesser.com/network-plus/n10-009/n10-009-video/n10-009-training-course/)
 
