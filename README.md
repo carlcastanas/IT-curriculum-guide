@@ -485,6 +485,7 @@ Here's a sample tech resume that you can use as a reference:
 
 ### Additional Resources
 
+- [JobEmerge](https://www.jobemerge.work) - Freemium AI career copilot with a job-fit test, resume translation, and a Markdown resume editor.
 - [Tech Resume Writing Tips by Dice](https://www.dice.com/tech-candidate/how-to-write-a-resume)
 - [GitHub's Guide to Your Profile](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/about-your-profile)
 - [Coursera's Computer Science Courses](https://www.coursera.org/browse/computer-science)
